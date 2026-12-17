@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-16T21:15:00.012Z",
-  "count": 5648,
+  "generatedAt": "2026-12-17T06:10:22.168Z",
+  "count": 5636,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 420
+      "ms": 457
     },
     "tartu": {
       "ok": true,
       "count": 1023,
-      "ms": 3343
-    },
-    "meetup": {
-      "ok": true,
-      "count": 21,
-      "ms": 5767
+      "ms": 3345
     },
     "piletilevi": {
       "ok": true,
       "count": 1935,
-      "ms": 7167
+      "ms": 4886
+    },
+    "meetup": {
+      "ok": true,
+      "count": 21,
+      "ms": 4856
     },
     "fienta": {
       "ok": true,
-      "count": 2975,
-      "ms": 13122
+      "count": 2972,
+      "ms": 13096
     }
   },
   "cities": {
-    "Tallinn": 2393,
+    "Tallinn": 2387,
     "Tartu": 1171,
     "Pärnu": 201,
     "Rakvere": 171,
-    "Narva": 80,
+    "Narva": 79,
     "Otepää": 53,
     "Haapsalu": 52,
     "Kuressaare": 42,
     "Viljandi": 41,
-    "Jõgeva": 39,
+    "Jõgeva": 37,
     "Hara": 28,
     "Võru": 24,
     "Elva vald": 24,
@@ -60,25 +60,24 @@
     "Kaagna": 13,
     "Haljala vald": 12,
     "Türi": 12,
-    "Kastre vald": 11,
     "Värska": 11,
     "Tabasalu": 11,
     "Anija vald": 10,
     "Saue vald": 10,
+    "Kastre vald": 10,
     "Tartu vald": 10,
     "Haabneeme": 10,
     "Tapa vald": 10,
-    "Ülenurme": 9,
     "Nõo vald": 9,
     "Raasiku vald": 9,
     "Kambja vald": 8,
+    "Ülenurme": 8,
     "Laagri": 8,
     "Saku": 8,
     "Narva-Jõesuu": 8,
     "Kohtla-Järve": 6,
     "Viimsi": 6,
     "Sindi": 6,
-    "Põlva vald": 6,
     "Tõrva": 6,
     "Luke": 6,
     "Kostivere": 6,
@@ -88,6 +87,7 @@
     "Kanepi vald": 5,
     "Luunja vald": 5,
     "Põltsamaa": 5,
+    "Põlva vald": 5,
     "Saku vald": 5,
     "Vändra vald": 5,
     "Suure-Jaani vald": 5,
@@ -187,9 +187,9 @@
     "Laimjala": 1,
     "Räpina": 1,
     "Valjala-Nurme": 1,
-    "Pajusti": 1,
     "Maarja-Magdaleena": 1,
     "Mäetaguse": 1,
+    "Pajusti": 1,
     "Tsooru": 1,
     "Kihelkonna": 1,
     "Lümanda": 1,
@@ -249,6 +249,7 @@
     "Puka": 1,
     "Rannu vald": 1,
     "Harju County": 1,
+    "Vastse-Kuuste": 1,
     "Linaküla": 1,
     "Annikoru": 1,
     "Mulgi vald": 1,
@@ -276,19 +277,19 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 624,
-    "business": 482,
-    "family": 1042,
-    "community": 429,
-    "food": 233,
+    "exhibition": 620,
+    "business": 480,
+    "family": 1038,
+    "community": 428,
+    "food": 232,
     "other": 201,
-    "tour": 216,
+    "tour": 214,
     "sport": 331,
-    "music": 1008,
-    "theatre": 2314,
+    "music": 1003,
+    "theatre": 2305,
     "dance": 247,
-    "film": 174,
-    "lecture": 130,
+    "film": 178,
+    "lecture": 133,
     "comedy": 220,
     "festival": 191,
     "market": 11,
@@ -296,8 +297,8 @@
   },
   "langs": {
     "ru": 349,
-    "et": 4761,
-    "en": 739
+    "et": 4751,
+    "en": 736
   },
   "unknownCategoryKeys": {
     "skiing": 51,
