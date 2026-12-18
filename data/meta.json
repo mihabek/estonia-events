@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T22:16:59.276Z",
-  "count": 5633,
+  "generatedAt": "2026-12-18T05:38:56.292Z",
+  "count": 5627,
   "sources": {
     "tartu": {
       "ok": true,
       "count": 1001,
-      "ms": 2992
-    },
-    "piletilevi": {
-      "ok": true,
-      "count": 1934,
-      "ms": 5457
+      "ms": 2851
     },
     "meetup": {
       "ok": true,
       "count": 17,
-      "ms": 7039
+      "ms": 4671
+    },
+    "piletilevi": {
+      "ok": true,
+      "count": 1934,
+      "ms": 5068
     },
     "eventbrite": {
       "ok": true,
       "count": 33,
-      "ms": 10265
+      "ms": 11238
     },
     "fienta": {
       "ok": true,
-      "count": 2956,
-      "ms": 13421
+      "count": 2954,
+      "ms": 12629
     }
   },
   "cities": {
-    "Tallinn": 2399,
-    "Tartu": 1152,
-    "Pärnu": 197,
-    "Rakvere": 170,
-    "Narva": 79,
+    "Tallinn": 2396,
+    "Tartu": 1150,
+    "Pärnu": 198,
+    "Rakvere": 169,
+    "Narva": 80,
     "Otepää": 53,
     "Haapsalu": 52,
     "Kuressaare": 42,
@@ -49,18 +49,18 @@
     "Kõrgessaare": 17,
     "Roela": 16,
     "Jõhvi": 16,
-    "Kääriku": 16,
     "Albu vald": 15,
     "Saarde vald": 15,
     "Kose vald": 14,
     "Valga": 14,
+    "Kääriku": 14,
     "Põlva": 13,
     "Kaagna": 13,
-    "Rapla": 12,
     "Paide": 12,
     "Haljala vald": 12,
     "Türi": 12,
     "Anija vald": 11,
+    "Rapla": 11,
     "Tabasalu": 11,
     "Saue vald": 10,
     "Kastre vald": 10,
@@ -70,10 +70,10 @@
     "Värska": 10,
     "Tapa vald": 10,
     "Ülenurme": 9,
+    "Laagri": 9,
     "Nõo vald": 9,
     "Kambja vald": 8,
     "Kohtla-Järve": 8,
-    "Laagri": 8,
     "Saku": 8,
     "Narva-Jõesuu": 8,
     "Elva": 7,
@@ -281,18 +281,18 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 601,
+    "exhibition": 602,
     "business": 489,
-    "family": 1007,
+    "family": 1008,
     "community": 428,
-    "food": 229,
+    "food": 230,
     "other": 217,
-    "tour": 218,
-    "sport": 332,
-    "music": 996,
-    "theatre": 2293,
-    "dance": 247,
-    "film": 174,
+    "tour": 220,
+    "sport": 330,
+    "music": 992,
+    "theatre": 2292,
+    "dance": 245,
+    "film": 175,
     "lecture": 131,
     "comedy": 226,
     "festival": 193,
@@ -300,9 +300,9 @@
     "party": 30
   },
   "langs": {
-    "ru": 351,
-    "et": 4728,
-    "en": 758
+    "ru": 350,
+    "et": 4722,
+    "en": 760
   },
   "unknownCategoryKeys": {
     "skiing": 51,
