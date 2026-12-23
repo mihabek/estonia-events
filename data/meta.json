@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-23T14:04:27.688Z",
-  "count": 5359,
+  "generatedAt": "2026-12-23T23:16:18.441Z",
+  "count": 5314,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 460
+      "ms": 389
     },
     "tartu": {
       "ok": true,
-      "count": 931,
-      "ms": 3683
+      "count": 921,
+      "ms": 2654
+    },
+    "piletilevi": {
+      "ok": true,
+      "count": 1875,
+      "ms": 4268
     },
     "meetup": {
       "ok": true,
       "count": 17,
-      "ms": 5284
-    },
-    "piletilevi": {
-      "ok": true,
-      "count": 1889,
-      "ms": 11342
+      "ms": 4864
     },
     "fienta": {
       "ok": true,
-      "count": 2843,
-      "ms": 12674
+      "count": 2827,
+      "ms": 11179
     }
   },
   "cities": {
-    "Tallinn": 2258,
-    "Tartu": 1063,
+    "Tallinn": 2233,
+    "Tartu": 1049,
     "Pärnu": 170,
     "Rakvere": 158,
-    "Narva": 72,
+    "Narva": 73,
     "Otepää": 52,
     "Haapsalu": 50,
     "Kuressaare": 45,
@@ -44,7 +44,7 @@
     "Võru": 22,
     "Otepää vald": 22,
     "Tõstamaa osavald": 20,
-    "Viimsi vald": 18,
+    "Viimsi vald": 17,
     "Keila": 17,
     "Kääriku": 17,
     "Haljala vald": 16,
@@ -53,15 +53,15 @@
     "Valga": 15,
     "Saarde vald": 15,
     "Kose vald": 14,
-    "Roela": 14,
     "Paide": 14,
     "Keila vald": 14,
     "Albu vald": 14,
-    "Tabasalu": 13,
     "Põlva": 13,
     "Kaagna": 13,
+    "Roela": 12,
     "Türi": 12,
     "Raasiku vald": 12,
+    "Tabasalu": 12,
     "Saue vald": 11,
     "Rapla": 11,
     "Anija vald": 10,
@@ -94,6 +94,7 @@
     "Suure-Jaani vald": 5,
     "Saladus": 5,
     "Kanepi vald": 4,
+    "Sillamäe": 4,
     "Jõgeva vald": 4,
     "Haljala": 4,
     "Jüri": 4,
@@ -122,18 +123,15 @@
     "Karksi vald": 3,
     "Kiviõli": 2,
     "Setomaa vald": 2,
-    "Sillamäe": 2,
     "Peetri": 2,
     "Lääne-Harju vald": 2,
     "Luunja vald": 2,
     "Reiu": 2,
     "Tinu": 2,
-    "Tõrva vald": 2,
     "Hullo": 2,
     "Tsooru": 2,
     "Tornimäe": 2,
     "Antsla": 2,
-    "Hüüru": 2,
     "Obinitsa": 2,
     "Laitse": 2,
     "Palamuse": 2,
@@ -193,6 +191,7 @@
     "Pühajärve": 1,
     "Kaarepere": 1,
     "Vääna-Jõesuu": 1,
+    "Tõrva vald": 1,
     "Koeru": 1,
     "Ruusmäe": 1,
     "Järva-Jaani": 1,
@@ -209,6 +208,8 @@
     "Vinni": 1,
     "Mikitamäe": 1,
     "Kadrina vald": 1,
+    "Väike-Maarja": 1,
+    "Kehra": 1,
     "Turba": 1,
     "Uusküla": 1,
     "Munalaskme": 1,
@@ -229,6 +230,7 @@
     "Lüganuse": 1,
     "Väätsa vald": 1,
     "Harku vald": 1,
+    "Hüüru": 1,
     "Uue-Antsla": 1,
     "Salme vald": 1,
     "Vana-Vigala": 1,
@@ -272,28 +274,28 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 553,
-    "business": 506,
-    "family": 840,
-    "community": 401,
-    "food": 217,
-    "other": 191,
-    "tour": 195,
-    "sport": 336,
-    "music": 857,
-    "theatre": 2301,
-    "dance": 223,
-    "film": 133,
-    "lecture": 119,
+    "exhibition": 546,
+    "business": 505,
+    "family": 820,
+    "community": 402,
+    "food": 212,
+    "other": 188,
+    "tour": 192,
+    "sport": 334,
+    "music": 833,
+    "theatre": 2294,
+    "dance": 221,
+    "film": 134,
+    "lecture": 118,
     "comedy": 272,
-    "festival": 200,
-    "market": 7,
+    "festival": 199,
+    "market": 5,
     "party": 19
   },
   "langs": {
-    "ru": 309,
-    "et": 4562,
-    "en": 682
+    "ru": 308,
+    "et": 4526,
+    "en": 670
   },
   "unknownCategoryKeys": {
     "skiing": 51,
