@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-22T23:20:28.624Z",
-  "count": 5285,
+  "generatedAt": "2026-12-23T06:17:26.989Z",
+  "count": 5287,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 298
+      "ms": 349
     },
     "tartu": {
       "ok": true,
-      "count": 927,
-      "ms": 2558
+      "count": 929,
+      "ms": 2865
     },
     "piletilevi": {
       "ok": true,
       "count": 1838,
-      "ms": 5521
+      "ms": 4590
     },
     "meetup": {
       "ok": true,
       "count": 17,
-      "ms": 5971
+      "ms": 5517
     },
     "fienta": {
       "ok": true,
-      "count": 2828,
-      "ms": 11632
+      "count": 2829,
+      "ms": 11394
     }
   },
   "cities": {
     "Tallinn": 2244,
-    "Tartu": 1056,
+    "Tartu": 1058,
     "Pärnu": 168,
     "Rakvere": 157,
     "Narva": 71,
     "Otepää": 52,
     "Haapsalu": 49,
-    "Kuressaare": 41,
+    "Kuressaare": 42,
     "Viljandi": 36,
     "Jõgeva": 35,
     "Hara": 28,
@@ -220,7 +220,6 @@
     "Soolu": 1,
     "Rannu": 1,
     "Sonda": 1,
-    "Lüganuse": 1,
     "Väätsa vald": 1,
     "Harku vald": 1,
     "Uue-Antsla": 1,
@@ -272,16 +271,16 @@
     "exhibition": 556,
     "business": 502,
     "family": 844,
-    "community": 395,
-    "food": 211,
+    "community": 396,
+    "food": 212,
     "other": 191,
     "tour": 195,
     "sport": 335,
-    "music": 843,
-    "theatre": 2245,
+    "music": 845,
+    "theatre": 2244,
     "dance": 218,
     "film": 133,
-    "lecture": 119,
+    "lecture": 120,
     "comedy": 222,
     "festival": 199,
     "market": 7,
@@ -289,7 +288,7 @@
   },
   "langs": {
     "ru": 311,
-    "et": 4488,
+    "et": 4490,
     "en": 681
   },
   "unknownCategoryKeys": {
