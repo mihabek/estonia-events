@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-23T23:16:18.441Z",
-  "count": 5314,
+  "generatedAt": "2026-12-24T06:25:21.858Z",
+  "count": 5313,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 389
+      "ms": 275
     },
     "tartu": {
       "ok": true,
-      "count": 921,
-      "ms": 2654
-    },
-    "piletilevi": {
-      "ok": true,
-      "count": 1875,
-      "ms": 4268
+      "count": 922,
+      "ms": 3013
     },
     "meetup": {
       "ok": true,
       "count": 17,
-      "ms": 4864
+      "ms": 4662
+    },
+    "piletilevi": {
+      "ok": true,
+      "count": 1875,
+      "ms": 5813
     },
     "fienta": {
       "ok": true,
-      "count": 2827,
-      "ms": 11179
+      "count": 2826,
+      "ms": 11705
     }
   },
   "cities": {
-    "Tallinn": 2233,
-    "Tartu": 1049,
-    "Pärnu": 170,
+    "Tallinn": 2231,
+    "Tartu": 1050,
+    "Pärnu": 169,
     "Rakvere": 158,
     "Narva": 73,
     "Otepää": 52,
@@ -83,12 +83,12 @@
     "Viimsi": 6,
     "Luke": 6,
     "Kostivere": 6,
-    "Laagri": 6,
     "Sindi": 6,
     "Loksa": 6,
     "Viinistu": 6,
     "Kuusalu vald": 6,
     "Saku vald": 5,
+    "Laagri": 5,
     "Tapa": 5,
     "Vändra vald": 5,
     "Suure-Jaani vald": 5,
@@ -132,6 +132,7 @@
     "Tsooru": 2,
     "Tornimäe": 2,
     "Antsla": 2,
+    "Hüüru": 2,
     "Obinitsa": 2,
     "Laitse": 2,
     "Palamuse": 2,
@@ -164,7 +165,6 @@
     "Suur Munamägi": 1,
     "Õngu": 1,
     "Pühajõe": 1,
-    "Nasva": 1,
     "Tammiste": 1,
     "Kolga-Jaani": 1,
     "Kärla": 1,
@@ -230,7 +230,6 @@
     "Lüganuse": 1,
     "Väätsa vald": 1,
     "Harku vald": 1,
-    "Hüüru": 1,
     "Uue-Antsla": 1,
     "Salme vald": 1,
     "Vana-Vigala": 1,
@@ -277,16 +276,16 @@
     "exhibition": 546,
     "business": 505,
     "family": 820,
-    "community": 402,
-    "food": 212,
+    "community": 401,
+    "food": 213,
     "other": 188,
-    "tour": 192,
+    "tour": 193,
     "sport": 334,
     "music": 833,
-    "theatre": 2294,
-    "dance": 221,
+    "theatre": 2292,
+    "dance": 220,
     "film": 134,
-    "lecture": 118,
+    "lecture": 117,
     "comedy": 272,
     "festival": 199,
     "market": 5,
@@ -295,7 +294,7 @@
   "langs": {
     "ru": 308,
     "et": 4526,
-    "en": 670
+    "en": 669
   },
   "unknownCategoryKeys": {
     "skiing": 51,
