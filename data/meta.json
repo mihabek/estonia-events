@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-12-24T06:25:21.858Z",
-  "count": 5313,
+  "generatedAt": "2026-12-24T18:58:25.672Z",
+  "count": 5303,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 275
+      "ms": 297
     },
     "tartu": {
       "ok": true,
-      "count": 922,
-      "ms": 3013
-    },
-    "meetup": {
-      "ok": true,
-      "count": 17,
-      "ms": 4662
+      "count": 919,
+      "ms": 3365
     },
     "piletilevi": {
       "ok": true,
-      "count": 1875,
-      "ms": 5813
+      "count": 1873,
+      "ms": 5465
+    },
+    "meetup": {
+      "ok": true,
+      "count": 14,
+      "ms": 5698
     },
     "fienta": {
       "ok": true,
-      "count": 2826,
-      "ms": 11705
+      "count": 2827,
+      "ms": 12664
     }
   },
   "cities": {
-    "Tallinn": 2231,
-    "Tartu": 1050,
-    "Pärnu": 169,
-    "Rakvere": 158,
-    "Narva": 73,
+    "Tallinn": 2233,
+    "Tartu": 1048,
+    "Pärnu": 171,
+    "Rakvere": 157,
+    "Narva": 71,
     "Otepää": 52,
     "Haapsalu": 50,
     "Kuressaare": 45,
     "Viljandi": 38,
     "Jõgeva": 36,
     "Hara": 28,
-    "Elva vald": 26,
+    "Elva vald": 25,
     "Võru": 22,
     "Otepää vald": 22,
     "Tõstamaa osavald": 20,
@@ -58,7 +58,6 @@
     "Albu vald": 14,
     "Põlva": 13,
     "Kaagna": 13,
-    "Roela": 12,
     "Türi": 12,
     "Raasiku vald": 12,
     "Tabasalu": 12,
@@ -79,6 +78,7 @@
     "Kambja vald": 7,
     "Põlva vald": 7,
     "Põltsamaa": 7,
+    "Roela": 6,
     "Tõrva": 6,
     "Viimsi": 6,
     "Luke": 6,
@@ -273,32 +273,32 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 546,
-    "business": 505,
-    "family": 820,
-    "community": 401,
+    "exhibition": 548,
+    "business": 506,
+    "family": 814,
+    "community": 398,
     "food": 213,
-    "other": 188,
-    "tour": 193,
+    "other": 184,
+    "tour": 191,
     "sport": 334,
     "music": 833,
-    "theatre": 2292,
-    "dance": 220,
+    "theatre": 2293,
+    "dance": 221,
     "film": 134,
     "lecture": 117,
     "comedy": 272,
-    "festival": 199,
+    "festival": 200,
     "market": 5,
     "party": 19
   },
   "langs": {
-    "ru": 308,
-    "et": 4526,
-    "en": 669
+    "ru": 312,
+    "et": 4515,
+    "en": 668
   },
   "unknownCategoryKeys": {
     "skiing": 51,
-    "tartu jõululinn": 11,
+    "tartu jõululinn": 10,
     "wrestling": 1,
     "chanson": 1
   }
