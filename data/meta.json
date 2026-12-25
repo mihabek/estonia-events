@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-24T18:58:25.672Z",
+  "generatedAt": "2026-12-25T06:31:04.961Z",
   "count": 5303,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 297
+      "ms": 321
     },
     "tartu": {
       "ok": true,
       "count": 919,
-      "ms": 3365
-    },
-    "piletilevi": {
-      "ok": true,
-      "count": 1873,
-      "ms": 5465
+      "ms": 2855
     },
     "meetup": {
       "ok": true,
-      "count": 14,
-      "ms": 5698
+      "count": 17,
+      "ms": 5070
+    },
+    "piletilevi": {
+      "ok": true,
+      "count": 1872,
+      "ms": 6823
     },
     "fienta": {
       "ok": true,
-      "count": 2827,
-      "ms": 12664
+      "count": 2818,
+      "ms": 12017
     }
   },
   "cities": {
-    "Tallinn": 2233,
+    "Tallinn": 2229,
     "Tartu": 1048,
     "Pärnu": 171,
     "Rakvere": 157,
@@ -38,7 +38,7 @@
     "Haapsalu": 50,
     "Kuressaare": 45,
     "Viljandi": 38,
-    "Jõgeva": 36,
+    "Jõgeva": 34,
     "Hara": 28,
     "Elva vald": 25,
     "Võru": 22,
@@ -83,12 +83,12 @@
     "Viimsi": 6,
     "Luke": 6,
     "Kostivere": 6,
+    "Laagri": 6,
     "Sindi": 6,
     "Loksa": 6,
     "Viinistu": 6,
     "Kuusalu vald": 6,
     "Saku vald": 5,
-    "Laagri": 5,
     "Tapa": 5,
     "Vändra vald": 5,
     "Suure-Jaani vald": 5,
@@ -273,28 +273,28 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 548,
-    "business": 506,
-    "family": 814,
-    "community": 398,
-    "food": 213,
+    "exhibition": 547,
+    "business": 507,
+    "family": 812,
+    "community": 397,
+    "food": 208,
     "other": 184,
-    "tour": 191,
-    "sport": 334,
+    "tour": 192,
+    "sport": 333,
     "music": 833,
-    "theatre": 2293,
-    "dance": 221,
+    "theatre": 2299,
+    "dance": 218,
     "film": 134,
-    "lecture": 117,
+    "lecture": 118,
     "comedy": 272,
-    "festival": 200,
+    "festival": 199,
     "market": 5,
-    "party": 19
+    "party": 18
   },
   "langs": {
     "ru": 312,
-    "et": 4515,
-    "en": 668
+    "et": 4517,
+    "en": 665
   },
   "unknownCategoryKeys": {
     "skiing": 51,
