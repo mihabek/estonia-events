@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-26T06:17:19.484Z",
-  "count": 5269,
+  "generatedAt": "2026-12-26T13:28:21.976Z",
+  "count": 5261,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 409
+      "ms": 302
     },
     "tartu": {
       "ok": true,
-      "count": 914,
-      "ms": 2768
-    },
-    "piletilevi": {
-      "ok": true,
-      "count": 1863,
-      "ms": 3662
+      "count": 909,
+      "ms": 3210
     },
     "meetup": {
       "ok": true,
-      "count": 17,
-      "ms": 4666
+      "count": 16,
+      "ms": 5357
+    },
+    "piletilevi": {
+      "ok": true,
+      "count": 1859,
+      "ms": 6545
     },
     "fienta": {
       "ok": true,
-      "count": 2795,
-      "ms": 11963
+      "count": 2796,
+      "ms": 11474
     }
   },
   "cities": {
-    "Tallinn": 2220,
-    "Tartu": 1048,
-    "Pärnu": 169,
+    "Tallinn": 2222,
+    "Tartu": 1046,
+    "Pärnu": 168,
     "Rakvere": 157,
-    "Narva": 72,
+    "Narva": 69,
     "Otepää": 52,
     "Haapsalu": 50,
     "Kuressaare": 44,
-    "Viljandi": 38,
+    "Viljandi": 37,
     "Jõgeva": 34,
     "Hara": 28,
     "Elva vald": 24,
@@ -70,14 +70,14 @@
     "Tapa vald": 10,
     "Ülenurme": 9,
     "Elva": 9,
-    "Kastre vald": 8,
     "Kohtla-Järve": 8,
     "Nõo vald": 8,
     "Saku": 8,
     "Narva-Jõesuu": 8,
     "Kambja vald": 7,
-    "Põlva vald": 7,
+    "Kastre vald": 7,
     "Põltsamaa": 7,
+    "Põlva vald": 6,
     "Viimsi": 6,
     "Luke": 6,
     "Kostivere": 6,
@@ -181,7 +181,6 @@
     "Laekvere": 1,
     "Kurepalu": 1,
     "Rõuge": 1,
-    "Raadi": 1,
     "Pühajärve": 1,
     "Kaarepere": 1,
     "Vääna-Jõesuu": 1,
@@ -209,6 +208,7 @@
     "Kobela": 1,
     "Sangaste": 1,
     "Iisaku vald": 1,
+    "Pae": 1,
     "Tarvastu": 1,
     "Väätsa": 1,
     "Vändra": 1,
@@ -236,6 +236,7 @@
     "Puka": 1,
     "Rannu vald": 1,
     "Harju County": 1,
+    "Vastse-Kuuste": 1,
     "Linaküla": 1,
     "Annikoru": 1,
     "Mulgi vald": 1,
@@ -265,32 +266,32 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 543,
-    "business": 503,
-    "family": 798,
-    "community": 401,
+    "exhibition": 545,
+    "business": 504,
+    "family": 795,
+    "community": 400,
     "food": 200,
-    "other": 183,
-    "tour": 191,
-    "sport": 335,
-    "music": 816,
-    "theatre": 2292,
-    "dance": 213,
+    "other": 182,
+    "tour": 183,
+    "sport": 334,
+    "music": 815,
+    "theatre": 2288,
+    "dance": 212,
     "film": 132,
-    "lecture": 119,
-    "comedy": 271,
+    "lecture": 117,
+    "comedy": 270,
     "festival": 197,
     "market": 5,
     "party": 19
   },
   "langs": {
-    "ru": 310,
-    "et": 4489,
+    "ru": 304,
+    "et": 4481,
     "en": 660
   },
   "unknownCategoryKeys": {
     "skiing": 51,
-    "tartu jõululinn": 10,
+    "tartu jõululinn": 9,
     "wrestling": 1,
     "chanson": 1
   }
