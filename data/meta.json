@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-28T22:44:57.508Z",
-  "count": 5400,
+  "generatedAt": "2026-12-29T07:26:23.003Z",
+  "count": 5429,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 123
+      "ms": 754
     },
     "tartu": {
       "ok": true,
-      "count": 885,
-      "ms": 2694
-    },
-    "meetup": {
-      "ok": true,
-      "count": 16,
-      "ms": 4993
+      "count": 913,
+      "ms": 3100
     },
     "piletilevi": {
       "ok": true,
       "count": 1813,
-      "ms": 6486
+      "ms": 5242
+    },
+    "meetup": {
+      "ok": true,
+      "count": 20,
+      "ms": 6684
     },
     "fienta": {
       "ok": true,
-      "count": 3027,
-      "ms": 13403
+      "count": 3030,
+      "ms": 13337
     }
   },
   "cities": {
-    "Tallinn": 2336,
-    "Tartu": 1031,
+    "Tallinn": 2335,
+    "Tartu": 1057,
     "Pärnu": 213,
     "Rakvere": 149,
-    "Narva": 60,
+    "Narva": 61,
     "Otepää": 52,
     "Haapsalu": 48,
     "Kuressaare": 43,
@@ -50,11 +50,11 @@
     "Viimsi vald": 16,
     "Haljala vald": 15,
     "Paide": 15,
+    "Jõhvi": 15,
     "Põlva": 15,
     "Valga": 15,
     "Saarde vald": 15,
     "Kose vald": 14,
-    "Jõhvi": 14,
     "Keila vald": 14,
     "Albu vald": 14,
     "Tabasalu": 13,
@@ -75,17 +75,17 @@
     "Narva-Jõesuu": 8,
     "Kastre vald": 7,
     "Põltsamaa": 7,
+    "Laagri": 7,
     "Nõo vald": 7,
     "Kambja vald": 6,
     "Viimsi": 6,
-    "Laagri": 6,
+    "Luke": 6,
     "Kostivere": 6,
     "Sindi": 6,
     "Loksa": 6,
     "Viinistu": 6,
     "Kuusalu vald": 6,
     "Põlva vald": 5,
-    "Luke": 5,
     "Tõrva": 5,
     "Saku vald": 5,
     "Tapa": 5,
@@ -135,6 +135,7 @@
     "Norra": 2,
     "Peipsiääre vald": 2,
     "Munalaskme": 2,
+    "Võsu": 2,
     "Antsla": 2,
     "Varstu": 2,
     "Luunja": 2,
@@ -216,7 +217,6 @@
     "Vana-Vigala": 1,
     "Orissaare vald": 1,
     "Vihula": 1,
-    "Võsu": 1,
     "Kambja": 1,
     "Anija": 1,
     "Häädemeeste vald": 1,
@@ -260,28 +260,28 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 721,
-    "business": 564,
-    "family": 945,
-    "community": 399,
+    "exhibition": 720,
+    "business": 562,
+    "family": 946,
+    "community": 404,
     "food": 197,
     "other": 172,
     "tour": 172,
     "sport": 327,
-    "music": 757,
-    "theatre": 2260,
+    "music": 758,
+    "theatre": 2261,
     "dance": 200,
-    "film": 151,
-    "lecture": 126,
+    "film": 178,
+    "lecture": 127,
     "comedy": 271,
     "festival": 196,
     "market": 5,
-    "party": 16
+    "party": 18
   },
   "langs": {
-    "ru": 275,
-    "et": 4443,
-    "en": 853
+    "ru": 277,
+    "et": 4468,
+    "en": 855
   },
   "unknownCategoryKeys": {
     "skiing": 51,
