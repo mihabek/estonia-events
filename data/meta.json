@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-29T20:11:19.800Z",
-  "count": 5472,
+  "generatedAt": "2026-12-30T06:52:35.089Z",
+  "count": 5476,
   "sources": {
     "eventbrite": {
       "ok": true,
       "count": 0,
-      "ms": 167
+      "ms": 317
     },
     "tartu": {
       "ok": true,
-      "count": 907,
-      "ms": 2158
-    },
-    "meetup": {
-      "ok": true,
-      "count": 16,
-      "ms": 4510
+      "count": 909,
+      "ms": 2753
     },
     "piletilevi": {
       "ok": true,
       "count": 1800,
-      "ms": 7259
+      "ms": 3182
+    },
+    "meetup": {
+      "ok": true,
+      "count": 21,
+      "ms": 5608
     },
     "fienta": {
       "ok": true,
-      "count": 3106,
-      "ms": 12181
+      "count": 3108,
+      "ms": 12396
     }
   },
   "cities": {
-    "Tallinn": 2346,
-    "Tartu": 1060,
-    "Pärnu": 234,
+    "Tallinn": 2344,
+    "Tartu": 1061,
+    "Pärnu": 236,
     "Rakvere": 148,
-    "Narva": 66,
+    "Narva": 65,
     "Otepää": 52,
     "Haapsalu": 48,
     "Kuressaare": 43,
@@ -155,7 +155,6 @@
     "Jõelähtme vald": 2,
     "Laulasmaa": 2,
     "Valgeranna": 2,
-    "Rõngu": 2,
     "Antsla vald": 2,
     "Viljandi vald": 2,
     "Raasiku": 2,
@@ -172,7 +171,6 @@
     "Kaarepere": 1,
     "Vääna-Jõesuu": 1,
     "Tõrva vald": 1,
-    "Koeru": 1,
     "Ruusmäe": 1,
     "Järva-Jaani": 1,
     "Aegviidu": 1,
@@ -191,6 +189,7 @@
     "Kadrina vald": 1,
     "Väike-Maarja": 1,
     "Kehra": 1,
+    "Turba": 1,
     "Uusküla": 1,
     "Munalaskme": 1,
     "Kobela": 1,
@@ -223,6 +222,7 @@
     "Häädemeeste vald": 1,
     "Elbiku": 1,
     "Lihula vald": 1,
+    "Rõngu": 1,
     "Orissaare": 1,
     "Võru vald": 1,
     "Puka": 1,
@@ -261,18 +261,18 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 731,
-    "business": 572,
-    "family": 965,
-    "community": 420,
-    "food": 201,
-    "other": 195,
-    "tour": 177,
+    "exhibition": 727,
+    "business": 569,
+    "family": 960,
+    "community": 433,
+    "food": 200,
+    "other": 194,
+    "tour": 178,
     "sport": 328,
     "music": 749,
-    "theatre": 2251,
+    "theatre": 2249,
     "dance": 204,
-    "film": 192,
+    "film": 191,
     "lecture": 129,
     "comedy": 271,
     "festival": 197,
@@ -280,8 +280,8 @@
     "party": 17
   },
   "langs": {
-    "ru": 275,
-    "et": 4466,
+    "ru": 273,
+    "et": 4472,
     "en": 900
   },
   "unknownCategoryKeys": {
