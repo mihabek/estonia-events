@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2027-01-01T07:17:40.701Z",
-  "count": 5271,
+  "generatedAt": "2027-01-01T20:07:15.605Z",
+  "count": 5353,
   "sources": {
-    "eventbrite": {
-      "ok": true,
-      "count": 0,
-      "ms": 236
-    },
     "tartu": {
       "ok": true,
       "count": 893,
-      "ms": 2212
+      "ms": 2536
     },
     "meetup": {
       "ok": true,
-      "count": 21,
-      "ms": 4451
+      "count": 19,
+      "ms": 4684
     },
     "piletilevi": {
       "ok": true,
-      "count": 1777,
-      "ms": 4817
+      "count": 1776,
+      "ms": 7721
+    },
+    "eventbrite": {
+      "ok": true,
+      "count": 32,
+      "ms": 10352
     },
     "fienta": {
       "ok": true,
-      "count": 2945,
-      "ms": 11712
+      "count": 2992,
+      "ms": 12753
     }
   },
   "cities": {
-    "Tallinn": 2306,
-    "Tartu": 1017,
-    "Pärnu": 222,
-    "Rakvere": 147,
+    "Tallinn": 2366,
+    "Tartu": 1025,
+    "Pärnu": 221,
+    "Rakvere": 146,
     "Narva": 62,
     "Otepää": 53,
     "Haapsalu": 45,
@@ -44,11 +44,10 @@
     "Otepää vald": 22,
     "Võru": 21,
     "Tõstamaa osavald": 20,
+    "Kõrgessaare": 17,
     "Keila": 17,
     "Põlva": 16,
     "Viimsi vald": 16,
-    "Kääriku": 16,
-    "Kõrgessaare": 15,
     "Tartu vald": 15,
     "Valga": 15,
     "Jõhvi": 15,
@@ -59,10 +58,11 @@
     "Haljala vald": 14,
     "Keila vald": 14,
     "Albu vald": 14,
+    "Tabasalu": 13,
     "Türi": 12,
     "Raasiku vald": 12,
-    "Tabasalu": 12,
     "Rapla": 12,
+    "Kääriku": 12,
     "Anija vald": 10,
     "Haabneeme": 10,
     "Värska": 10,
@@ -165,6 +165,7 @@
     "Kaarepere": 1,
     "Vääna-Jõesuu": 1,
     "Tõrva vald": 1,
+    "Koeru": 1,
     "Ruusmäe": 1,
     "Peetri": 1,
     "Järva-Jaani": 1,
@@ -184,10 +185,13 @@
     "Vinni": 1,
     "Mikitamäe": 1,
     "Kadrina vald": 1,
+    "Väike-Maarja": 1,
+    "Kehra": 1,
     "Turba": 1,
     "Uusküla": 1,
     "Kiviõli": 1,
     "Kuimetsa": 1,
+    "Kobela": 1,
     "Paistu": 1,
     "Sangaste": 1,
     "Iisaku vald": 1,
@@ -216,6 +220,7 @@
     "Kambja": 1,
     "Anija": 1,
     "Torma": 1,
+    "Kääpa": 1,
     "Häädemeeste vald": 1,
     "Elbiku": 1,
     "Lihula vald": 1,
@@ -257,28 +262,28 @@
     "Vinni vald": 1
   },
   "categories": {
-    "exhibition": 686,
-    "business": 529,
-    "family": 932,
-    "community": 428,
-    "food": 174,
-    "other": 188,
-    "sport": 311,
-    "tour": 170,
-    "dance": 185,
-    "film": 179,
-    "music": 696,
-    "theatre": 2228,
-    "lecture": 128,
-    "comedy": 270,
+    "exhibition": 715,
+    "business": 540,
+    "family": 944,
+    "community": 435,
+    "food": 183,
+    "other": 211,
+    "sport": 305,
+    "tour": 172,
+    "dance": 187,
+    "film": 180,
+    "music": 697,
+    "theatre": 2239,
+    "lecture": 129,
+    "comedy": 274,
     "festival": 194,
     "market": 5,
-    "party": 14
+    "party": 18
   },
   "langs": {
     "ru": 266,
-    "et": 4309,
-    "en": 862
+    "et": 4330,
+    "en": 923
   },
   "unknownCategoryKeys": {
     "skiing": 51,
