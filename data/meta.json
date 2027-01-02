@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2027-01-01T20:07:15.605Z",
-  "count": 5353,
+  "generatedAt": "2027-01-02T06:49:32.348Z",
+  "count": 5369,
   "sources": {
     "tartu": {
       "ok": true,
-      "count": 893,
-      "ms": 2536
+      "count": 891,
+      "ms": 3033
     },
     "meetup": {
       "ok": true,
-      "count": 19,
-      "ms": 4684
+      "count": 22,
+      "ms": 4406
     },
     "piletilevi": {
       "ok": true,
-      "count": 1776,
-      "ms": 7721
+      "count": 1774,
+      "ms": 7796
     },
     "eventbrite": {
       "ok": true,
-      "count": 32,
-      "ms": 10352
+      "count": 39,
+      "ms": 11693
     },
     "fienta": {
       "ok": true,
-      "count": 2992,
-      "ms": 12753
+      "count": 2994,
+      "ms": 12690
     }
   },
   "cities": {
-    "Tallinn": 2366,
+    "Tallinn": 2368,
     "Tartu": 1025,
-    "Pärnu": 221,
-    "Rakvere": 146,
-    "Narva": 62,
+    "Pärnu": 223,
+    "Rakvere": 148,
+    "Narva": 61,
     "Otepää": 53,
     "Haapsalu": 45,
     "Kuressaare": 43,
@@ -54,6 +54,7 @@
     "Saarde vald": 15,
     "Kose vald": 14,
     "Paide": 14,
+    "Kääriku": 14,
     "Kaagna": 14,
     "Haljala vald": 14,
     "Keila vald": 14,
@@ -62,7 +63,6 @@
     "Türi": 12,
     "Raasiku vald": 12,
     "Rapla": 12,
-    "Kääriku": 12,
     "Anija vald": 10,
     "Haabneeme": 10,
     "Värska": 10,
@@ -115,8 +115,6 @@
     "Lääne-Harju vald": 2,
     "Reiu": 2,
     "Tinu": 2,
-    "Laitse": 2,
-    "Kurepalu": 2,
     "Hargla": 2,
     "Palamuse": 2,
     "Jõgeva vald": 2,
@@ -153,6 +151,7 @@
     "Rõngu": 2,
     "Antsla vald": 2,
     "Viljandi vald": 2,
+    "Tornimäe": 2,
     "Raasiku": 2,
     "Mustvee vald": 2,
     "Maardu": 2,
@@ -165,7 +164,6 @@
     "Kaarepere": 1,
     "Vääna-Jõesuu": 1,
     "Tõrva vald": 1,
-    "Koeru": 1,
     "Ruusmäe": 1,
     "Peetri": 1,
     "Järva-Jaani": 1,
@@ -178,6 +176,7 @@
     "Luunja vald": 1,
     "Seljametsa": 1,
     "Vasula": 1,
+    "Kurepalu": 1,
     "Porkuni": 1,
     "Riidaja": 1,
     "Kunda": 1,
@@ -233,7 +232,6 @@
     "Vastse-Kuuste": 1,
     "Linaküla": 1,
     "Annikoru": 1,
-    "Tornimäe": 1,
     "Tsooru": 1,
     "Mulgi vald": 1,
     "Rebasemõisa": 1,
@@ -245,6 +243,7 @@
     "Randvere": 1,
     "Kõo": 1,
     "Audru vald": 1,
+    "Laitse": 1,
     "Tsirgumäe": 1,
     "Saue": 1,
     "Mustjõe": 1,
@@ -263,27 +262,27 @@
   },
   "categories": {
     "exhibition": 715,
-    "business": 540,
+    "business": 543,
     "family": 944,
-    "community": 435,
-    "food": 183,
-    "other": 211,
-    "sport": 305,
-    "tour": 172,
-    "dance": 187,
+    "community": 438,
+    "food": 182,
+    "other": 218,
+    "sport": 311,
+    "tour": 171,
+    "dance": 190,
     "film": 180,
-    "music": 697,
-    "theatre": 2239,
-    "lecture": 129,
+    "music": 696,
+    "theatre": 2240,
+    "lecture": 130,
     "comedy": 274,
-    "festival": 194,
+    "festival": 195,
     "market": 5,
-    "party": 18
+    "party": 17
   },
   "langs": {
     "ru": 266,
-    "et": 4330,
-    "en": 923
+    "et": 4340,
+    "en": 933
   },
   "unknownCategoryKeys": {
     "skiing": 51,
